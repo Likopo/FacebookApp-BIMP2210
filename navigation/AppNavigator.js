@@ -19,10 +19,11 @@ const AppNavigator = () => {
         tabBarShowLabel: false,
         tabBarActiveTintColor: '#1877F2',
         tabBarInactiveTintColor: '#65676B',
-        tabBarStyle: {
+    tabBarStyle: {
           backgroundColor: '#fff',
           borderTopColor: '#E4E6EB',
-          height: 56,
+          height: 70,
+          paddingBottom: 10,
           elevation: 8,
           shadowColor: '#000',
           shadowOffset: { width: 0, height: -2 },

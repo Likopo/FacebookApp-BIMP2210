@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "1eb1eb41-9f9a-47ac-9a23-6e6a861c0a09"
+      }
+    },
+    "android": {
+      "package": "com.likopo.facebookredesign"
+    }
+  }
+}

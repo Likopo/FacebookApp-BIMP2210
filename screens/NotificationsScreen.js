@@ -5,11 +5,11 @@ import { Ionicons } from '@expo/vector-icons';
 import Avatar from '../components/Avatar';
 
 const NOTIFICATIONS = [
-  { id: '1', name: 'Alice Mokoena', action: 'liked your post.', time: '2m ago', icon: 'thumbs-up', color: '#1877F2' },
-  { id: '2', name: 'Bob Khumalo', action: 'commented on your photo.', time: '15m ago', icon: 'chatbubble', color: '#45BD62' },
-  { id: '3', name: 'Sara Letsie', action: 'shared your post.', time: '1h ago', icon: 'arrow-redo', color: '#F7B928' },
-  { id: '4', name: 'Tom Ramaema', action: 'sent you a friend request.', time: '3h ago', icon: 'person-add', color: '#1877F2' },
-  { id: '5', name: 'Nina Phiri', action: 'reacted 😍 to your story.', time: '5h ago', icon: 'heart', color: '#F02849' },
+  { id: '1', name: 'Mokoena Lerato', action: 'liked your post.', time: '2m ago', icon: 'thumbs-up', color: '#1877F2' },
+  { id: '2', name: 'Mpho Thite', action: 'commented on your photo.', time: '15m ago', icon: 'chatbubble', color: '#45BD62' },
+  { id: '3', name: 'Dooda Likopo', action: 'shared your post.', time: '1h ago', icon: 'arrow-redo', color: '#F7B928' },
+  { id: '4', name: 'Mosuwe Thakholi', action: 'sent you a friend request.', time: '3h ago', icon: 'person-add', color: '#1877F2' },
+  { id: '5', name: 'Letata Phiri', action: 'reacted ❤️ to your story.', time: '5h ago', icon: 'heart', color: '#F02849' },
 ];
 
 const NotificationsScreen = () => {
